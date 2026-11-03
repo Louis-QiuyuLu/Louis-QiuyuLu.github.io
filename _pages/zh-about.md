@@ -86,7 +86,7 @@ ref: about
 - *2020 年 12 月*，Online-Germany Physics Tournament 2020（By20队伍）最佳评论员
 - *2018 年 3 月*，科学大数据讲座，南巴黎大学荣誉学分（PARIS-SUD HONORS）
 - *2018 年 2 月*，美国大学生数学建模竞赛（MCM/ICM）二等奖（Honorable Mention）
-- *2018 年 1 月*，国际大学生理论物理竞赛（University Physics Competition）并列第一
+- *2018 年 1 月*，国际大学生理论物理竞赛（International Theoretical Physics Olympiad for Undergraduate Students）并列第一
 - *2017 年 11 月*，大学生物理竞赛（University Physics Competition）银牌
 - *2017 年 10 月*，启明特优生（前 0.5%）
 - *2017 年 10 月*，国家奖学金（前 1%）
