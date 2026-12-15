@@ -75,11 +75,11 @@ ref: about
 
 # 🗓 学术会议
 - *2026 年 12 月*，第九届国家粒子治疗研讨会（9th National Particle Therapy Symposium），悉尼 Westmead 医院
-  — **海报展示（Poster）：** *"Microdosimetry assessment of LET optimised proton plans in a CIRS731 head and neck phantom using Geant4 simulation toolkit"*（[PDF](./Groningen_CMRP_Purple_A0_Poster.pdf)）
+  — **海报展示（Poster）：** *"Microdosimetry assessment of LET optimised proton plans in a CIRS731 head and neck phantom using Geant4 simulation toolkit"*（[PDF](/Groningen_CMRP_Purple_A0_Poster.pdf)）
   <details>
   <summary>查看海报</summary>
-  <a href="./Groningen_CMRP_Purple_A0_Poster.pdf">
-    <img src="./Groningen_CMRP_Purple_A0_Poster.png" alt="Groningen CMRP A0 Poster" width="600">
+  <a href="/Groningen_CMRP_Purple_A0_Poster.pdf">
+    <img src="/Groningen_CMRP_Purple_A0_Poster.png" alt="Groningen CMRP A0 Poster" width="600">
   </a>
   </details>
 - *2026 年 12 月*，MedPhys26，悉尼大学
