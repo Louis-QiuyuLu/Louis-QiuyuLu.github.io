@@ -74,7 +74,7 @@ ref: about
 - [Experimental measurement of the quantum geometric tensor using coupled qubits in diamond](https://doi.org/10.1093/nsr/nwz193), Min Yu, Pengcheng Yang, Musang Gong, Qingyun Cao, **Qiuyu Lu**, Haibin Liu, Shaoliang Zhang, Martin B Plenio, Fedor Jelezko, Tomoki Ozawa, Nathan Goldman, Jianming Cai, *National Science Review*, **Volume 7, Issue 2**, February 2020, Pages 254–260.
 
 # 🗓 学术会议
-- *2026 年 12 月*，第九届国家粒子治疗研讨会（9th National Particle Therapy Symposium），悉尼 Westmead 医院
+- *2026 年 12 月*，第九届国家粒子治疗研讨会（9th National Particle Therapy Symposium），悉尼 Westmead 医院<br>
   *海报展示（Poster）：* *"Microdosimetry assessment of LET optimised proton plans in a CIRS731 head and neck phantom using Geant4 simulation toolkit"*（[PDF](/Groningen_CMRP_Purple_A0_Poster.pdf)）
   <details>
   <summary>查看海报</summary>
@@ -82,13 +82,13 @@ ref: about
     <img src="/Groningen_CMRP_Purple_A0_Poster.png" alt="Groningen CMRP A0 Poster" width="600">
   </a>
   </details>
-- *2026 年 12 月*，MedPhys26，悉尼大学
+- *2026 年 12 月*，MedPhys26，悉尼大学<br>
   *口头报告（Talk）：* *"Microdosimetry assessment of LET optimised proton plans in a CIRS731 head and neck phantom using Geant4 simulation toolkit"*
 - *2026 年 1 月*，Space Qualification 2026，悉尼
 - *2025 年 2 月*，MMND-ITRO 2025，悉尼
-- *2019 年 3 月*，美国物理学会三月会议（APS March Meeting），波士顿  
-- *2019 年 1 月*，多体纠缠与拓扑物态冬季学校，南方科技大学  
-- *2017 年 12 月*，中国物理学会秋季学术会议，武汉大学  
+- *2019 年 3 月*，美国物理学会三月会议（APS March Meeting），波士顿
+- *2019 年 1 月*，多体纠缠与拓扑物态冬季学校，南方科技大学
+- *2017 年 12 月*，中国物理学会秋季学术会议，武汉大学
 - *2017 年 10 月*，全国量子模拟学术研讨会，山西大学
 
 # 🎖 荣誉奖项
