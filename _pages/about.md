@@ -76,14 +76,16 @@ My current research interests include particle therapy and radiation biology. In
 - [Experimental measurement of the quantum geometric tensor using coupled qubits in diamond](https://doi.org/10.1093/nsr/nwz193), Min Yu, Pengcheng Yang, Musang Gong, Qingyun Cao, **Qiuyu Lu**, Haibin Liu, Shaoliang Zhang, Martin B Plenio, Fedor Jelezko, Tomoki Ozawa, Nathan GoldAman, Jianming Cai, *National Science Review*, **Volume 7, Issue 2**, February 2020, Pages 254–260.
 
 # 🗓️ Conferences
-- *Dec 2026*, 9th National Particle Therapy Symposium, Westmead Hospital, Sydney — **Poster:** *"Microdosimetry assessment of LET optimised proton plans in a CIRS731 head and neck phantom using Geant4 simulation toolkit"* ([PDF](files/Groningen_CMRP_Purple_A0_Poster.pdf))
+- *Dec 2026*, 9th National Particle Therapy Symposium, Westmead Hospital, Sydney
+  — **Poster:** *"Microdosimetry assessment of LET optimised proton plans in a CIRS731 head and neck phantom using Geant4 simulation toolkit"* ([PDF](files/Groningen_CMRP_Purple_A0_Poster.pdf))
   <details>
   <summary>View Poster</summary>
   <a href="./Groningen_CMRP_Purple_A0_Poster.pdf">
     <img src="./Groningen_CMRP_Purple_A0_Poster.png" alt="Groningen CMRP A0 Poster" width="600">
   </a>
   </details>
-- *Dec 2026*, MedPhys26, University of Sydney — **Talk:** *"Microdosimetry assessment of LET optimised proton plans in a CIRS731 head and neck phantom using Geant4 simulation toolkit"*
+- *Dec 2026*, MedPhys26, University of Sydney
+  — **Talk:** *"Microdosimetry assessment of LET optimised proton plans in a CIRS731 head and neck phantom using Geant4 simulation toolkit"*
 - *Jan 2026*, Space Qualification 2026, Sydney
 - *Feb 2025*, MMND-ITRO 2025, Sydney
 - *Mar 2019*, American Physical Society March Meeting, Boston.
